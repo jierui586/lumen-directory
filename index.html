@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#f7f6f1">
-  <meta name="description" content="微光目录：一个轻量级、基于浏览器的资源目录查看器。">
+  <meta name="description" content="杰瑞：一个轻量级、基于浏览器的资源目录查看器。">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
-  <title>微光目录 · 资源目录查看器</title>
+  <title>杰瑞</title>
   <style>
     :root {
       --bg: #f7f6f1;
@@ -191,63 +191,6 @@
       font-weight: 750;
       letter-spacing: -0.04em;
       line-height: 1.1;
-    }
-
-    .brand-subtitle {
-      margin: 6px 0 0;
-      color: var(--muted);
-      font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      line-height: 1.4;
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(118px, auto));
-      gap: 1px;
-      flex: 0 1 auto;
-      min-width: 0;
-      padding: 0;
-      margin: 0;
-      overflow: hidden;
-      background: var(--line);
-      border: 1px solid rgba(217, 227, 240, 0.92);
-      border-radius: 18px;
-      box-shadow: 0 12px 32px rgba(31, 63, 115, 0.055);
-    }
-
-    .stat {
-      min-width: 0;
-      padding: 12px 20px 13px;
-      background: rgba(255, 255, 255, 0.84);
-      -webkit-backdrop-filter: blur(10px);
-      backdrop-filter: blur(10px);
-    }
-
-    .stat dt {
-      margin: 0;
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      line-height: 1.4;
-      white-space: nowrap;
-    }
-
-    .stat dd {
-      margin: 4px 0 0;
-      color: #18243a;
-      font-size: 22px;
-      font-variant-numeric: tabular-nums;
-      font-weight: 700;
-      letter-spacing: -0.025em;
-      line-height: 1.25;
-      white-space: nowrap;
-    }
-
-    .stat:last-child dd {
-      color: var(--blue);
     }
 
     .directory-card {
@@ -815,15 +758,6 @@
         gap: 18px;
       }
 
-      .stats {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        width: 100%;
-      }
-
-      .stat {
-        padding: 12px 16px 13px;
-      }
-
       .toolbar {
         flex-wrap: wrap;
         gap: 14px;
@@ -883,29 +817,6 @@
 
       h1 {
         font-size: 25px;
-      }
-
-      .brand-subtitle {
-        margin-top: 4px;
-        font-size: 12px;
-      }
-
-      .stats {
-        border-radius: 16px;
-      }
-
-      .stat {
-        padding: 11px 10px 12px;
-      }
-
-      .stat dt {
-        font-size: 11px;
-        letter-spacing: 0;
-      }
-
-      .stat dd {
-        margin-top: 4px;
-        font-size: 17px;
       }
 
       .directory-card {
@@ -1112,19 +1023,6 @@
     }
 
     @media (max-width: 360px) {
-      .stat {
-        padding-right: 7px;
-        padding-left: 7px;
-      }
-
-      .stat dt {
-        font-size: 10.5px;
-      }
-
-      .stat dd {
-        font-size: 15.5px;
-      }
-
       .back-btn {
         padding: 0 9px 0 6px;
       }
@@ -1168,26 +1066,8 @@
             <circle cx="42.2" cy="7.6" r="1.4" fill="#FFFFFF"/>
           </svg>
         </div>
-        <div>
-          <h1>微光目录</h1>
-          <p class="brand-subtitle">资源目录查看器</p>
-        </div>
+        <h1>杰瑞</h1>
       </div>
-
-      <dl class="stats" aria-label="目录统计">
-        <div class="stat">
-          <dt>总文件数</dt>
-          <dd id="statFiles" title="—">—</dd>
-        </div>
-        <div class="stat">
-          <dt>总文件夹数</dt>
-          <dd id="statFolders" title="—">—</dd>
-        </div>
-        <div class="stat">
-          <dt>文件总量</dt>
-          <dd id="statBytes" title="—">—</dd>
-        </div>
-      </dl>
     </header>
 
     <main>
@@ -1265,7 +1145,7 @@
     </main>
 
     <footer class="site-footer">
-      <p>微光目录<span aria-hidden="true">·</span>仅展示目录索引，不存储、不缓存资源文件</p>
+      <p>杰瑞<span aria-hidden="true">·</span>仅展示目录索引，不存储、不缓存资源文件</p>
     </footer>
   </div>
 

@@ -38,9 +38,6 @@
 
   const elements = {
     directoryCard: byId("directoryCard"),
-    statFiles: byId("statFiles"),
-    statFolders: byId("statFolders"),
-    statBytes: byId("statBytes"),
     backButton: byId("backButton"),
     breadcrumbsNav: byId("breadcrumbsNav"),
     breadcrumbs: byId("breadcrumbs"),
@@ -239,15 +236,7 @@
     state.folderNames = folderNames;
   }
 
-  function populateStaticDetails() {
-    const summary = snapshot.summary;
-    elements.statFiles.textContent = numberFormatter.format(summary.files);
-    elements.statFiles.title = numberFormatter.format(summary.files) + " 个文件";
-    elements.statFolders.textContent = numberFormatter.format(summary.folders);
-    elements.statFolders.title = numberFormatter.format(summary.folders) + " 个文件夹";
-    elements.statBytes.textContent = formatBytes(summary.bytes);
-    elements.statBytes.title = numberFormatter.format(summary.bytes) + " 字节";
-
+  function populateSnapshotMeta() {
     elements.snapshotTime.dateTime = snapshot.generatedAt;
     elements.snapshotTime.title = snapshot.generatedAt;
     elements.snapshotTime.textContent = formatSnapshotTime(snapshot.generatedAt) + "（本地时间）";
@@ -608,12 +597,6 @@
   }
 
   function showFatalState() {
-    elements.statFiles.textContent = "—";
-    elements.statFolders.textContent = "—";
-    elements.statBytes.textContent = "—";
-    elements.statFiles.title = "目录数据不可用";
-    elements.statFolders.title = "目录数据不可用";
-    elements.statBytes.title = "目录数据不可用";
     elements.backButton.disabled = true;
     elements.searchInput.disabled = true;
     elements.listInfo.textContent = "目录暂不可用";
@@ -632,7 +615,7 @@
       }
       snapshot = window.DIRECTORY_DATA;
       buildIndex();
-      populateStaticDetails();
+      populateSnapshotMeta();
       bindEvents();
       const initialFid = readFolderFromUrl() || snapshot.rootFid;
       navigate(initialFid, { mode: "replace" });
