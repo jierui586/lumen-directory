@@ -3,7 +3,7 @@
 
   // The destination is decoded only when a download button is clicked.
   // Base64 keeps the address out of visible markup; it is not encryption.
-  const SHARE_PAGE_BASE64 = "aHR0cHM6Ly9wYW4ucXVhcmsuY24vcy81YjdiNGViYmVmZjA=";
+  const SHARE_PAGE_BASE64 = "aHR0cHM6Ly9wYW4ucXVhcmsuY24vcy83NzFlZWRlNjI5Njg=";
 
   const FOLDER_ICON =
     '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">' +
