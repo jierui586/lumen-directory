@@ -1,18 +1,18 @@
 window.DIRECTORY_DATA = {
   "schema": 1,
   "title": "G6",
-  "generatedAt": "2027-01-02T03:50:36Z",
+  "generatedAt": "2027-01-02T11:11:49Z",
   "rootFid": "11e87e4ff5d14f99b583b6932a4c7b12",
   "summary": {
-    "files": 414,
-    "folders": 133,
-    "bytes": 459675634329
+    "files": 375,
+    "folders": 130,
+    "bytes": 456477315759
   },
   "directories": {
     "11e87e4ff5d14f99b583b6932a4c7b12": [
       {
-        "name": "VODKA-continued",
-        "fid": "c20645c19bb14b74b607371d267f2265",
+        "name": "【必下】游戏启动器",
+        "fid": "1efe072d4b4d44658b75f550ffae8383",
         "dir": true,
         "size": 0
       },
@@ -23,20 +23,8 @@ window.DIRECTORY_DATA = {
         "size": 0
       },
       {
-        "name": "【必下】游戏启动器",
-        "fid": "1efe072d4b4d44658b75f550ffae8383",
-        "dir": true,
-        "size": 0
-      },
-      {
         "name": "【已解压】游戏本体",
         "fid": "ed159a1e9a2b4291b2a62cc404a35982",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "VODKA官方启动器全版本",
-        "fid": "64d1cd5f5b8041ada5d7931b7ae6ac62",
         "dir": true,
         "size": 0
       },
@@ -63,88 +51,6 @@ window.DIRECTORY_DATA = {
         "fid": "a89bf58cd177403a8f0faf494e0d9c67",
         "dir": false,
         "size": 58
-      }
-    ],
-    "c20645c19bb14b74b607371d267f2265": [
-      {
-        "name": "Vodka Continued 1.1.6 完整运行库.zip",
-        "fid": "92a46df3195c483f84bac80b7ef869a6",
-        "dir": false,
-        "size": 872004835
-      },
-      {
-        "name": "【无病毒】Vodka-ClemEsBot1病毒检测说明.txt",
-        "fid": "007374716a2b49ff986a38bf21d79023",
-        "dir": false,
-        "size": 9163
-      },
-      {
-        "name": "Vodka Continued 1.0.0.zip",
-        "fid": "3091bddcb55c4e44a5eef9be58cb7643",
-        "dir": false,
-        "size": 26665673
-      },
-      {
-        "name": "Vodka Continued 1.1.0.zip",
-        "fid": "3f4c66efa9964b009d1e26c5c685528a",
-        "dir": false,
-        "size": 26984185
-      },
-      {
-        "name": "Vodka Continued 1.1.2.zip",
-        "fid": "598899f49c2e4e8ab2ba6aee08b2ae12",
-        "dir": false,
-        "size": 34874803
-      },
-      {
-        "name": "Vodka Continued 1.1.1.zip",
-        "fid": "6989df12d5cf4a4893538cf94458b32c",
-        "dir": false,
-        "size": 26991184
-      },
-      {
-        "name": "Vodka Continued 1.0.1.zip",
-        "fid": "9270e6c3ce684b78a625a093de9e4bae",
-        "dir": false,
-        "size": 26665853
-      },
-      {
-        "name": "Vodka Continued 1.1.4.zip",
-        "fid": "a74198b43ef640f8bd9675d51428dd8e",
-        "dir": false,
-        "size": 37451489
-      },
-      {
-        "name": "Vodka Continued 1.1.3.zip",
-        "fid": "af05e032b0b2468bb2fb8cf202405cc8",
-        "dir": false,
-        "size": 34899590
-      },
-      {
-        "name": "Vodka Continued 1.0.2.zip",
-        "fid": "c079baec01604ea9ad86c901dbdf0d9f",
-        "dir": false,
-        "size": 26796762
-      }
-    ],
-    "f1ba650775c74750a2fde33b8954c578": [
-      {
-        "name": "GTA6.Xbox.v1.0.2.1-CYBERLEEK",
-        "fid": "4223bf6d75724bddacf8aad9346012c9",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "【已解压内置exe启动器I大葱哥版本】",
-        "fid": "2c1934847bef4aacb7d8faf250c9528f",
-        "dir": false,
-        "size": 49
-      },
-      {
-        "name": "【下载整个GTA6-CYBERLEEK文件夹即可】",
-        "fid": "35457fe44f074db1acf45a769ac92bfa",
-        "dir": false,
-        "size": 47
       }
     ],
     "1efe072d4b4d44658b75f550ffae8383": [
@@ -185,6 +91,26 @@ window.DIRECTORY_DATA = {
         "size": 748438045
       }
     ],
+    "f1ba650775c74750a2fde33b8954c578": [
+      {
+        "name": "GTA6.Xbox.v1.0.2.1-CYBERLEEK",
+        "fid": "4223bf6d75724bddacf8aad9346012c9",
+        "dir": true,
+        "size": 0
+      },
+      {
+        "name": "【已解压内置exe启动器I大葱哥版本】",
+        "fid": "2c1934847bef4aacb7d8faf250c9528f",
+        "dir": false,
+        "size": 49
+      },
+      {
+        "name": "【下载整个GTA6-CYBERLEEK文件夹即可】",
+        "fid": "35457fe44f074db1acf45a769ac92bfa",
+        "dir": false,
+        "size": 47
+      }
+    ],
     "ed159a1e9a2b4291b2a62cc404a35982": [
       {
         "name": "GTA6.Xbox.v1.0.2.1-CYBERLEEK",
@@ -203,74 +129,6 @@ window.DIRECTORY_DATA = {
         "fid": "73cf818955064c29b8cc3d86b8a2b985",
         "dir": false,
         "size": 69
-      }
-    ],
-    "64d1cd5f5b8041ada5d7931b7ae6ac62": [
-      {
-        "name": "更老版本",
-        "fid": "85d80fa82c944f239a296c398bbe9abe",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "Vodka-0.9.2修改器F10无汉化.zip",
-        "fid": "04ce5ed324d24914aeb15c2b92f785f9",
-        "dir": false,
-        "size": 21615093
-      },
-      {
-        "name": "VODKA-0.9.0修改器F10汉化版.zip",
-        "fid": "1031440f4f6e4164bfe4f0a66fbf1167",
-        "dir": false,
-        "size": 739708930
-      },
-      {
-        "name": "VODKA-0.8.0.exe",
-        "fid": "3013f1084f624b389faf0211a0a2a47f",
-        "dir": false,
-        "size": 18802571
-      },
-      {
-        "name": "VODKA0.9.2补全运行库版本.zip",
-        "fid": "34828e653cea4f8eb21510e0122dc3b3",
-        "dir": false,
-        "size": 746349013
-      },
-      {
-        "name": "vodka-0.9.2.zip",
-        "fid": "3e56f87fb84e463e8d6008c61e5bf8b5",
-        "dir": false,
-        "size": 26465100
-      },
-      {
-        "name": "VODKA-0.9.0.exe",
-        "fid": "6fd7e05d89cb43a0931626706d0d40da",
-        "dir": false,
-        "size": 20056221
-      },
-      {
-        "name": "VODKA-0.8.1修改器汉化人物替换版.zip",
-        "fid": "7e94d54e9f564b61b656158f0b75ff4a",
-        "dir": false,
-        "size": 349193950
-      },
-      {
-        "name": "VODKA-0.9.1.exe",
-        "fid": "c38dcb3b5f6642138796c0a975822653",
-        "dir": false,
-        "size": 20457800
-      },
-      {
-        "name": "VODKA-0.8.1.exe",
-        "fid": "cf2459ac5a064392a169e85f3656c8ca",
-        "dir": false,
-        "size": 18804322
-      },
-      {
-        "name": "Vodka-0.9.1修改器F10汉化版.zip",
-        "fid": "fc23633676224ecb8f045453d7445570",
-        "dir": false,
-        "size": 741164148
       }
     ],
     "0d4c3752155042d787321f43e9d136ff": [
@@ -297,6 +155,172 @@ window.DIRECTORY_DATA = {
         "fid": "7d2a257f001745d595b1b2cb3e7f4cdd",
         "dir": false,
         "size": 53443536
+      }
+    ],
+    "2cf3e664469048e3b2fd03a8a2d12b58": [
+      {
+        "name": "Tequila龙舌兰-2.0.0-roxy汉化版.zip",
+        "fid": "221636167f1a46d18ee440efe63ed71c",
+        "dir": false,
+        "size": 929195525
+      },
+      {
+        "name": "Tequila-龙舌兰-1.1.0-roxy汉化正式版.zip",
+        "fid": "e5016220b0d64e64970ab1c5abed7361",
+        "dir": false,
+        "size": 464336543
+      },
+      {
+        "name": "Tequila龙舌兰1.0.0完整汉化版.zip",
+        "fid": "f6d9056a6e8447c5826a2b50b8527c9d",
+        "dir": false,
+        "size": 446728586
+      }
+    ],
+    "3ac230e45a224dc59115cca25171c836": [
+      {
+        "name": "【N卡】EngineHook3.3简中插帧存档版.zip",
+        "fid": "0b4d5a8aed8045639055c04fd2c9cd38",
+        "dir": false,
+        "size": 95772938
+      },
+      {
+        "name": "【A卡】EngineHook3.3简中插帧存档版.zip",
+        "fid": "0d912a1de52744468b094f2bac5928c6",
+        "dir": false,
+        "size": 90861776
+      }
+    ],
+    "68da4f2a479641049b63bcf6543431a4": [
+      {
+        "name": "Vodka Continued 1.1.6 完整运行库.zip",
+        "fid": "0c8dfd79059f46b19b7cf07b87ec2b98",
+        "dir": false,
+        "size": 872004835
+      },
+      {
+        "name": "Vodka Continued 1.1.3.zip",
+        "fid": "1107acb314f542329cdbe4d641284c80",
+        "dir": false,
+        "size": 34899590
+      },
+      {
+        "name": "Vodka Continued 1.1.1.zip",
+        "fid": "41e4e36f11ed4ab48d5bd99a9e0d0ead",
+        "dir": false,
+        "size": 26991184
+      },
+      {
+        "name": "Vodka Continued 1.1.4.zip",
+        "fid": "48926f2389784f3cbd05e4780166ca8f",
+        "dir": false,
+        "size": 39148343
+      },
+      {
+        "name": "Vodka Continued 1.0.2.zip",
+        "fid": "622b7107aae84deab3a2fd3fbc26c248",
+        "dir": false,
+        "size": 26796762
+      },
+      {
+        "name": "Vodka Continued 1.0.0.zip",
+        "fid": "9dc25a078c19407086eb8f561bed65e0",
+        "dir": false,
+        "size": 26665673
+      },
+      {
+        "name": "Vodka Continued 1.1.0.zip",
+        "fid": "bf64cd4e845347c6848e5a3d1f2550a5",
+        "dir": false,
+        "size": 26984185
+      },
+      {
+        "name": "【无病毒】Vodka-ClemEsBot1病毒检测说明.txt",
+        "fid": "d6134e47e843475fb109e473917ff0c5",
+        "dir": false,
+        "size": 9163
+      },
+      {
+        "name": "Vodka Continued 1.1.5 完整运行库.zip",
+        "fid": "e67c697514d3478eaf1b12dd3d297841",
+        "dir": false,
+        "size": 871469640
+      },
+      {
+        "name": "Vodka Continued 1.1.2.zip",
+        "fid": "ea8c5ca9ab534ef69cb8c59840626027",
+        "dir": false,
+        "size": 34874803
+      },
+      {
+        "name": "Vodka Continued 1.0.1.zip",
+        "fid": "f298ee0b904547f7b340b7b131bffb3a",
+        "dir": false,
+        "size": 26665853
+      }
+    ],
+    "c1c8d7ca0759431790c0419ebe32c2a8": [
+      {
+        "name": "更老版本",
+        "fid": "5a776744f16547d38e9f0d3c777c4c9f",
+        "dir": true,
+        "size": 0
+      },
+      {
+        "name": "VODKA-0.8.0.exe",
+        "fid": "29907942096c412397615846d1b3a4ff",
+        "dir": false,
+        "size": 18802571
+      },
+      {
+        "name": "vodka-0.9.2.zip",
+        "fid": "301105c31cbc4f99b070871fa58380aa",
+        "dir": false,
+        "size": 26465100
+      },
+      {
+        "name": "VODKA-0.8.1.exe",
+        "fid": "515bafcee17d469ea1e772c691b6c6e3",
+        "dir": false,
+        "size": 18804322
+      },
+      {
+        "name": "VODKA-0.9.1.exe",
+        "fid": "82ca5453ddc843e7a82d8e71adb3c0bb",
+        "dir": false,
+        "size": 20457800
+      },
+      {
+        "name": "VODKA-0.9.0.exe",
+        "fid": "b1b9c64503a14ed0b5a2ce77b149cd76",
+        "dir": false,
+        "size": 20056221
+      }
+    ],
+    "eed591933ad04a8d8925d74676b4afd1": [
+      {
+        "name": "LMB0.8.0汉化版.zip",
+        "fid": "3a7191a0798e433b9a441c0256fd2281",
+        "dir": false,
+        "size": 220880740
+      },
+      {
+        "name": "LMB0.8.1完整汉化版.zip",
+        "fid": "8f919a17fd9c4afe91a0c7e72409a5a3",
+        "dir": false,
+        "size": 221107981
+      },
+      {
+        "name": "LMB0.9.1完整汉化版.zip",
+        "fid": "dc4d5a28ffe34fb1ad93e548ff53143e",
+        "dir": false,
+        "size": 244030083
+      },
+      {
+        "name": "LMB0.9.0汉化版.zip",
+        "fid": "eef37a2be3f44349bf544532a7d5ceb2",
+        "dir": false,
+        "size": 234736918
       }
     ],
     "4223bf6d75724bddacf8aad9346012c9": [
@@ -577,166 +601,6 @@ window.DIRECTORY_DATA = {
         "size": 192585024
       }
     ],
-    "2cf3e664469048e3b2fd03a8a2d12b58": [
-      {
-        "name": "Tequila-龙舌兰-1.1.0-roxy汉化正式版.zip",
-        "fid": "e5016220b0d64e64970ab1c5abed7361",
-        "dir": false,
-        "size": 464336543
-      },
-      {
-        "name": "Tequila龙舌兰1.0.0完整汉化版.zip",
-        "fid": "f6d9056a6e8447c5826a2b50b8527c9d",
-        "dir": false,
-        "size": 446728586
-      }
-    ],
-    "3ac230e45a224dc59115cca25171c836": [
-      {
-        "name": "【N卡】EngineHook3.3简中插帧存档版.zip",
-        "fid": "0b4d5a8aed8045639055c04fd2c9cd38",
-        "dir": false,
-        "size": 95772938
-      },
-      {
-        "name": "【A卡】EngineHook3.3简中插帧存档版.zip",
-        "fid": "0d912a1de52744468b094f2bac5928c6",
-        "dir": false,
-        "size": 90861776
-      }
-    ],
-    "68da4f2a479641049b63bcf6543431a4": [
-      {
-        "name": "Vodka Continued 1.1.6 完整运行库.zip",
-        "fid": "0c8dfd79059f46b19b7cf07b87ec2b98",
-        "dir": false,
-        "size": 872004835
-      },
-      {
-        "name": "Vodka Continued 1.1.3.zip",
-        "fid": "1107acb314f542329cdbe4d641284c80",
-        "dir": false,
-        "size": 34899590
-      },
-      {
-        "name": "Vodka Continued 1.1.1.zip",
-        "fid": "41e4e36f11ed4ab48d5bd99a9e0d0ead",
-        "dir": false,
-        "size": 26991184
-      },
-      {
-        "name": "Vodka Continued 1.1.4.zip",
-        "fid": "48926f2389784f3cbd05e4780166ca8f",
-        "dir": false,
-        "size": 39148343
-      },
-      {
-        "name": "Vodka Continued 1.0.2.zip",
-        "fid": "622b7107aae84deab3a2fd3fbc26c248",
-        "dir": false,
-        "size": 26796762
-      },
-      {
-        "name": "Vodka Continued 1.0.0.zip",
-        "fid": "9dc25a078c19407086eb8f561bed65e0",
-        "dir": false,
-        "size": 26665673
-      },
-      {
-        "name": "Vodka Continued 1.1.0.zip",
-        "fid": "bf64cd4e845347c6848e5a3d1f2550a5",
-        "dir": false,
-        "size": 26984185
-      },
-      {
-        "name": "【无病毒】Vodka-ClemEsBot1病毒检测说明.txt",
-        "fid": "d6134e47e843475fb109e473917ff0c5",
-        "dir": false,
-        "size": 9163
-      },
-      {
-        "name": "Vodka Continued 1.1.5 完整运行库.zip",
-        "fid": "e67c697514d3478eaf1b12dd3d297841",
-        "dir": false,
-        "size": 871469640
-      },
-      {
-        "name": "Vodka Continued 1.1.2.zip",
-        "fid": "ea8c5ca9ab534ef69cb8c59840626027",
-        "dir": false,
-        "size": 34874803
-      },
-      {
-        "name": "Vodka Continued 1.0.1.zip",
-        "fid": "f298ee0b904547f7b340b7b131bffb3a",
-        "dir": false,
-        "size": 26665853
-      }
-    ],
-    "c1c8d7ca0759431790c0419ebe32c2a8": [
-      {
-        "name": "更老版本",
-        "fid": "5a776744f16547d38e9f0d3c777c4c9f",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "VODKA-0.8.0.exe",
-        "fid": "29907942096c412397615846d1b3a4ff",
-        "dir": false,
-        "size": 18802571
-      },
-      {
-        "name": "vodka-0.9.2.zip",
-        "fid": "301105c31cbc4f99b070871fa58380aa",
-        "dir": false,
-        "size": 26465100
-      },
-      {
-        "name": "VODKA-0.8.1.exe",
-        "fid": "515bafcee17d469ea1e772c691b6c6e3",
-        "dir": false,
-        "size": 18804322
-      },
-      {
-        "name": "VODKA-0.9.1.exe",
-        "fid": "82ca5453ddc843e7a82d8e71adb3c0bb",
-        "dir": false,
-        "size": 20457800
-      },
-      {
-        "name": "VODKA-0.9.0.exe",
-        "fid": "b1b9c64503a14ed0b5a2ce77b149cd76",
-        "dir": false,
-        "size": 20056221
-      }
-    ],
-    "eed591933ad04a8d8925d74676b4afd1": [
-      {
-        "name": "LMB0.8.0汉化版.zip",
-        "fid": "3a7191a0798e433b9a441c0256fd2281",
-        "dir": false,
-        "size": 220880740
-      },
-      {
-        "name": "LMB0.8.1完整汉化版.zip",
-        "fid": "8f919a17fd9c4afe91a0c7e72409a5a3",
-        "dir": false,
-        "size": 221107981
-      },
-      {
-        "name": "LMB0.9.1完整汉化版.zip",
-        "fid": "dc4d5a28ffe34fb1ad93e548ff53143e",
-        "dir": false,
-        "size": 244030083
-      },
-      {
-        "name": "LMB0.9.0汉化版.zip",
-        "fid": "eef37a2be3f44349bf544532a7d5ceb2",
-        "dir": false,
-        "size": 234736918
-      }
-    ],
     "e58e0b2041344195bdc605c18eb61ccb": [
       {
         "name": "data",
@@ -1013,128 +877,6 @@ window.DIRECTORY_DATA = {
         "fid": "ff9e40df3d5f43f5bc719195b9c219b8",
         "dir": false,
         "size": 1
-      }
-    ],
-    "85d80fa82c944f239a296c398bbe9abe": [
-      {
-        "name": "VODKA-0.6.1.exe",
-        "fid": "05960527ef394177b8bce6e431d40e6d",
-        "dir": false,
-        "size": 12889218
-      },
-      {
-        "name": "VODKA-0.6.2.exe",
-        "fid": "26907e31eec84130b79e1f1a587b81dc",
-        "dir": false,
-        "size": 13232803
-      },
-      {
-        "name": "VODKA-0.7.3.exe",
-        "fid": "3d07eb20170e405493f9e2830ed4e62a",
-        "dir": false,
-        "size": 14938226
-      },
-      {
-        "name": "VODKA-0.4.15.zip",
-        "fid": "3f84a0ee2e55438298b51fad6e4566d7",
-        "dir": false,
-        "size": 16952918
-      },
-      {
-        "name": "VODKA-0.5.4.zip",
-        "fid": "480e8c31eb494d968f092344349ed2c6",
-        "dir": false,
-        "size": 17200059
-      },
-      {
-        "name": "VODKA-0.4.11.zip",
-        "fid": "4810851f81ba4e8792f3fb764487d91f",
-        "dir": false,
-        "size": 16562079
-      },
-      {
-        "name": "VODKA-0.4.12.zip",
-        "fid": "79dc6bbd1b474bfbad3ab36f3d9bf05f",
-        "dir": false,
-        "size": 16658600
-      },
-      {
-        "name": "VODKA-0.6.3.exe",
-        "fid": "7a54e79bbe074257bee888d233ea4790",
-        "dir": false,
-        "size": 13234036
-      },
-      {
-        "name": "VODKA-0.7.7.exe",
-        "fid": "84c02db5705e4eb2baa19f10096d8bae",
-        "dir": false,
-        "size": 18413347
-      },
-      {
-        "name": "VODKA-0.7.6.exe",
-        "fid": "8c39e39c67044c4aa8fea14aeeacbc6f",
-        "dir": false,
-        "size": 15140437
-      },
-      {
-        "name": "VODKA-0.7.0.exe",
-        "fid": "92f713729cf441ea9cce4b828b20259c",
-        "dir": false,
-        "size": 13542992
-      },
-      {
-        "name": "VODKA-0.4.9.zip",
-        "fid": "a00e27a93a9b40bd825f232de21b73f4",
-        "dir": false,
-        "size": 16558522
-      },
-      {
-        "name": "VODKA-0.5.2.zip",
-        "fid": "b5295ba319e74820bdb92f17f89044f7",
-        "dir": false,
-        "size": 17154694
-      },
-      {
-        "name": "VODKA-0.7.1.exe",
-        "fid": "ba9884c334fc435d873e8a9d82076a7a",
-        "dir": false,
-        "size": 13742259
-      },
-      {
-        "name": "VODKA-0.4.10.zip",
-        "fid": "c8fe96313a1141b69c38d1254762e4ca",
-        "dir": false,
-        "size": 16562394
-      },
-      {
-        "name": "VODKA-0.5.5.zip",
-        "fid": "dfc1ac90a5c442cf9b12527c59f975b9",
-        "dir": false,
-        "size": 17181336
-      },
-      {
-        "name": "VODKA-0.5.3.zip",
-        "fid": "e54eeb8a05634f08946b81e2d2b18ca7",
-        "dir": false,
-        "size": 17181020
-      },
-      {
-        "name": "VODKA-0.7.2.exe",
-        "fid": "f30c94fb2c8342259b3a40766d5b254e",
-        "dir": false,
-        "size": 14835723
-      },
-      {
-        "name": "VODKA-0.4.13.zip",
-        "fid": "f856c18d72714f00a1f4704085b71c46",
-        "dir": false,
-        "size": 16677361
-      },
-      {
-        "name": "VODKA-0.6.0.exe",
-        "fid": "fbb04631e4ea49a6a333c1bcdb4e3c62",
-        "dir": false,
-        "size": 12895386
       }
     ],
     "3b89f9f8b53f41a783825a5e182f2a59": [
@@ -1451,70 +1193,6 @@ window.DIRECTORY_DATA = {
         "size": 1644061
       }
     ],
-    "af9b7cd3f8ef4995906b5bb0ed6bd0ea": [
-      {
-        "name": "ttdb",
-        "fid": "7e33822708e44383a4d5319dd70d1aa9",
-        "dir": true,
-        "size": 0
-      }
-    ],
-    "db7bc9f893394d9992fc80ed9add817f": [
-      {
-        "name": "core_restofworld",
-        "fid": "1cac41e1be3f455e8d493591bc0153b7",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "shared_minigame000",
-        "fid": "26092f1ea89c4973adbe423215d23ebd",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "core_licenses",
-        "fid": "5d0e9c255d0c42e6b57bb8754affac84",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "story000_restofworld",
-        "fid": "86e09f2263f043efb7b1505a300848da",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "core_bvh4",
-        "fid": "a990bdda0ff441b092ee274ba6167d69",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "story000",
-        "fid": "bcdf6f23c94746c9ab10e91cbb5c7a5c",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "story000_bvh4",
-        "fid": "e732d0ebf6494c66af1222b52ad374a5",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "shared_minigame000_bvh4",
-        "fid": "ea50f961478d4e2fbd35c2a77440c5c8",
-        "dir": true,
-        "size": 0
-      },
-      {
-        "name": "core_restofworld001",
-        "fid": "ecc122cac2624f71a32455a79779e5ed",
-        "dir": true,
-        "size": 0
-      }
-    ],
     "5a776744f16547d38e9f0d3c777c4c9f": [
       {
         "name": "VODKA-0.7.7.exe",
@@ -1635,6 +1313,70 @@ window.DIRECTORY_DATA = {
         "fid": "f3bc547690d84763a2848aafbea89622",
         "dir": false,
         "size": 15140437
+      }
+    ],
+    "af9b7cd3f8ef4995906b5bb0ed6bd0ea": [
+      {
+        "name": "ttdb",
+        "fid": "7e33822708e44383a4d5319dd70d1aa9",
+        "dir": true,
+        "size": 0
+      }
+    ],
+    "db7bc9f893394d9992fc80ed9add817f": [
+      {
+        "name": "core_restofworld",
+        "fid": "1cac41e1be3f455e8d493591bc0153b7",
+        "dir": true,
+        "size": 0
+      },
+      {
+        "name": "shared_minigame000",
+        "fid": "26092f1ea89c4973adbe423215d23ebd",
+        "dir": true,
+        "size": 0
+      },
+      {
+        "name": "core_licenses",
+        "fid": "5d0e9c255d0c42e6b57bb8754affac84",
+        "dir": true,
+        "size": 0
+      },
+      {
+        "name": "story000_restofworld",
+        "fid": "86e09f2263f043efb7b1505a300848da",
+        "dir": true,
+        "size": 0
+      },
+      {
+        "name": "core_bvh4",
+        "fid": "a990bdda0ff441b092ee274ba6167d69",
+        "dir": true,
+        "size": 0
+      },
+      {
+        "name": "story000",
+        "fid": "bcdf6f23c94746c9ab10e91cbb5c7a5c",
+        "dir": true,
+        "size": 0
+      },
+      {
+        "name": "story000_bvh4",
+        "fid": "e732d0ebf6494c66af1222b52ad374a5",
+        "dir": true,
+        "size": 0
+      },
+      {
+        "name": "shared_minigame000_bvh4",
+        "fid": "ea50f961478d4e2fbd35c2a77440c5c8",
+        "dir": true,
+        "size": 0
+      },
+      {
+        "name": "core_restofworld001",
+        "fid": "ecc122cac2624f71a32455a79779e5ed",
+        "dir": true,
+        "size": 0
       }
     ],
     "0b9517a335b749fe87bd28148aaa68ee": [
